@@ -1,0 +1,53 @@
+<template>
+
+    <lightning-card
+        title="Smart Support Dashboard"
+        icon-name="standard:dashboard">
+
+        <div class="slds-grid slds-wrap">
+
+            <div class="slds-col slds-size_1-of-2 slds-p-around_medium">
+
+                <lightning-card title="Total Incidents">
+
+                    <h1>{stats.Total}</h1>
+
+                </lightning-card>
+
+            </div>
+
+            <div class="slds-col slds-size_1-of-2 slds-p-around_medium">
+
+                <lightning-card title="Open Incidents">
+
+                    <h1>{stats.Open}</h1>
+
+                </lightning-card>
+
+            </div>
+
+            <div class="slds-col slds-size_1-of-2 slds-p-around_medium">
+
+                <lightning-card title="Closed Incidents">
+
+                    <h1>{stats.Closed}</h1>
+
+                </lightning-card>
+
+            </div>
+
+            <div class="slds-col slds-size_1-of-2 slds-p-around_medium">
+
+                <lightning-card title="Critical Incidents">
+
+                    <h1>{stats.Critical}</h1>
+
+                </lightning-card>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>
